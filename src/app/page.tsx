@@ -305,7 +305,7 @@ export default function Portfolio() {
                 JV
               </div> */}
               <h1 className="text-xl sm:text-2xl font-bold bg-linear-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                Dev HiTech
+                HiTech
               </h1>
             </div>
             
